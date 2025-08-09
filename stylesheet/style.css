@@ -1,0 +1,178 @@
+body {
+    margin: 0% auto;
+}
+
+header {
+    width: 100%;
+    background-color: powderblue;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0;
+    text-align: center;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+}
+
+section {
+    width: 100%;
+    background-color: azure;
+    position: absolute;
+    color: black;
+    margin: 155px 0px 10px 0px;
+}
+
+section a {
+    text-decoration: none;
+    color: blue;
+}
+.container{
+    width: 100%;
+    margin: 0% auto;
+}
+.box {
+    text-align: center;
+    display: flex;
+    margin: 50px;
+    padding: 50px;
+}
+
+.box h1 {
+    color: white;
+    text-align: center;
+}
+
+.left {
+    flex-basis: 50%;
+    background-color: white;
+    color: black;
+    padding: 10px;
+}
+
+.left img {
+    margin: 30px auto;
+    margin-left: 20px;
+    margin-right: 20px;
+    border: 5px solid black;
+}
+
+.left button {
+    background-color: white;
+}
+
+.right {
+    flex-basis: 50%;
+    background-color: powderblue;
+    color: black;
+    padding: 20px;
+    text-align: center;
+}
+
+ul {
+    text-align: justify;
+}
+
+ol {
+    text-align: justify;
+}
+
+.container2 {
+    text-align: center;
+    max-width: fit-content;
+    margin: 50px 50px 100px 350px;
+    padding: 50px;
+    background: linear-gradient(155deg, rgb(243, 241, 241) 20%, powderblue 40%, rgb(147, 189, 205) 80%);
+}
+
+.container2 ul {
+    text-align: center;
+}
+
+.container3 {
+    width: 80%;
+    margin: 50px 30px 60px 150px;
+    padding: 50px 200px 50px 200px;
+    max-width: fit-content;
+    background: linear-gradient(155deg, rgb(243, 241, 241) 20%, powderblue 40%, rgb(147, 189, 205) 80%);
+}
+.container4{
+    width: 80%;
+    margin: 10px 10px 10px 10px;
+    padding: 50px 200px 50px 200px;
+}
+.contact-box {
+        background-color: ghostwhite;
+        display: flex;
+    }
+
+    .contact-left {
+        flex-basis: 60%;
+        padding: 40px 60px;
+        color: powderblue;
+    }
+
+    .contact-left h2 {
+        background-color: powderblue;
+        color: white;
+    }
+
+    .contact-right {
+        flex-basis: 40%;
+        padding: 40px;
+        background-color: powderblue;
+        color: white;
+    }
+
+    h1 {
+        margin-bottom: 10px;
+    }
+
+    .container p {
+        margin-bottom: 40px;
+    }
+
+    .input-row {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 20px;
+    }
+
+    .input-row.input-group {
+        flex-basis: 45%;
+    }
+
+    input {
+        width: 100%;
+        padding-bottom: 5px;
+        border: none;
+        border-bottom: 1px solid black;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 6px;
+        color: powderblue;
+    }
+
+    button {
+        background-color: powderblue;
+        color: white;
+        width: 200px;
+        margin: 40px auto;
+        border: 1px solid black;
+    }
+
+    table {
+        padding: 30px;
+        display: justify;
+    }
+footer {
+    background-color: powderblue;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
